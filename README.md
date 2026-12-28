@@ -133,10 +133,6 @@ Key features include:
 ## 📝 Overview
 EVAAA (Essential Variables in Autonomous and Adaptive Agents) is a research platform for studying autonomy, adaptivity, and internal-state-driven control in reinforcement learning (RL) agents. The project consists of two main components:
 
-> ⚠️ ** Note for users viewing the repository via [https://anonymous.4open.science/r/evaaa-2486](https://anonymous.4open.science/r/evaaa-2486) **  
-> To ensure the links below function correctly, please first **manually click** on the `evaaa_unity` and `evaaa_train` folders  from the left sidebar.  
-> This step initializes the folder context and allows the linked documentation to load properly.
- 
 - **Unity Simulation Environment** ([evaaa_unity](./evaaa_unity/README.md)): A 3D, multimodal, curriculum-based environment where agents must regulate internal physiological variables (food, water, thermal, damage) to survive and adapt. Built with Unity ML-Agents, supporting rich sensory input and flexible configuration.
 - **Python Training Suite** ([evaaa_train](./evaaa_train/README.md)): A modular training and evaluation framework (based on SheepRL) for developing RL agents in the EVAAA environment. Includes implementations of DQN, PPO, and DreamerV3, with tools for logging, evaluation, and curriculum learning.
 
@@ -173,12 +169,24 @@ EVAAA (Essential Variables in Autonomous and Adaptive Agents) is a research plat
 
 
 ## 📬 Contact
-<!-- Contact information for questions or collaboration -->
+sungwoo320@gmail.com
 
 ## 🙏 Acknowledgements
-<!-- Credits for Unity ML-Agents, asset sources, and any collaborators or funding sources -->
+This work was supported by IBS-R015-D2 (Institute for Basic Science, South Korea; to C.-W.W. and S.-J.H.) and RS-2023-00217361 (Ministry of Science and ICT, Basic Research Laboratory, South Korea; to S.-J.H.).
 
 ## 📚 Citing EVAAA
+If you use EVAAA in your research, please cite our [NeurIPS 2025 paper](https://doi.org/10.52202/085713-2094):
+
+```bibtex
+@inproceedings{lee2025evaaa,
+  title     = {{EVAAA}: A Virtual Environment Platform for Essential Variables in Autonomous and Adaptive Agents},
+  author    = {Lee, Sungwoo and Lee, Jungmin and Kim, Sohee and Yoon, Hyebhin and Park, Shinwon and Park, Junhyeok and Bae, Jaehyuk and Hong, Seok-Jun and Woo, Choong-Wan},
+  booktitle = {Advances in Neural Information Processing Systems 38},
+  pages     = {69559--69600},
+  year      = {2025},
+  doi       = {10.52202/085713-2094}
+}
+```
 
 ## 📄 License
 This project is licensed under the [License: CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
